@@ -36,11 +36,6 @@ export default {
 			const name = this.$route.name
 			const params = { ...this.$route.params, firstDay: 'now' }
 
-			// Don't push new route when day didn't change
-			if (this.$route.params.firstDay === 'now') {
-				return
-			}
-
 			this.$router.push({ name, params, query: this.$route.query })
 		},
 	},
